@@ -65,3 +65,28 @@ if (mah1 >= 1)
 }
 if (!(mah1 >= 1))
     Console.WriteLine("Error");
+
+
+
+Console.Clear();
+Console.ForegroundColor = ConsoleColor.Green;
+Console.BackgroundColor = ConsoleColor.Gray;
+await Task.Delay(1000);
+Console.Write("Mah2: ");
+var mah2 = Convert.ToInt32(Console.ReadLine());
+if (mah2 >= 1)
+    if (mah2 > 3)
+        if (mah2 > 6)
+            if (mah2 > 9)
+                if (mah2 > 12)
+                    Console.WriteLine("Error");
+                else
+                    Console.WriteLine("Fasl zemestan");
+            else
+                Console.WriteLine("Fasl payeez");
+        else
+            Console.WriteLine("Fasl tabestan");
+    else
+        Console.WriteLine("Fasl bahar");
+else
+    Console.WriteLine("Error");
