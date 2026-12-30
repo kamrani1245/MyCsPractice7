@@ -1,4 +1,4 @@
-﻿/*//mohadese
+﻿//mohadese
 //yek barname benevisid ke shomare yek mah az sal ra az karbar begirad va esm fasl an ra namayesh bedahad
 Console.Clear();
 Console.ForegroundColor = ConsoleColor.Green;
@@ -25,14 +25,13 @@ if (mah >= 10 && mah <= 12)
 if (mah < 1 || mah > 12)
 {
     Console.WriteLine("Error");
-}*/
+}
 
 
 
 
 
-
-/*Console.Clear();
+Console.Clear();
 Console.ForegroundColor = ConsoleColor.Green;
 Console.BackgroundColor = ConsoleColor.Gray;
 await Task.Delay(1000);
@@ -64,11 +63,11 @@ if (mah1 >= 1)
         Console.WriteLine("Fasl bahar");
 }
 if (!(mah1 >= 1))
-    Console.WriteLine("Error");*/
+    Console.WriteLine("Error");
 
 
 
-/*Console.Clear();
+Console.Clear();
 Console.ForegroundColor = ConsoleColor.Green;
 Console.BackgroundColor = ConsoleColor.Gray;
 await Task.Delay(1000);
@@ -89,7 +88,7 @@ if (mah2 >= 1)
     else
         Console.WriteLine("Fasl bahar");
 else
-    Console.WriteLine("Error");*/
+    Console.WriteLine("Error");
 
 
 
