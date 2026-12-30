@@ -1,4 +1,4 @@
-﻿//mohadese
+﻿/*//mohadese
 //yek barname benevisid ke shomare yek mah az sal ra az karbar begirad va esm fasl an ra namayesh bedahad
 Console.Clear();
 Console.ForegroundColor = ConsoleColor.Green;
@@ -25,14 +25,14 @@ if (mah >= 10 && mah <= 12)
 if (mah < 1 || mah > 12)
 {
     Console.WriteLine("Error");
-}
+}*/
 
 
 
 
 
 
-Console.Clear();
+/*Console.Clear();
 Console.ForegroundColor = ConsoleColor.Green;
 Console.BackgroundColor = ConsoleColor.Gray;
 await Task.Delay(1000);
@@ -64,11 +64,11 @@ if (mah1 >= 1)
         Console.WriteLine("Fasl bahar");
 }
 if (!(mah1 >= 1))
-    Console.WriteLine("Error");
+    Console.WriteLine("Error");*/
 
 
 
-Console.Clear();
+/*Console.Clear();
 Console.ForegroundColor = ConsoleColor.Green;
 Console.BackgroundColor = ConsoleColor.Gray;
 await Task.Delay(1000);
@@ -89,4 +89,31 @@ if (mah2 >= 1)
     else
         Console.WriteLine("Fasl bahar");
 else
+    Console.WriteLine("Error");*/
+
+
+
+
+
+
+
+Console.Clear();
+Console.ForegroundColor = ConsoleColor.Green;
+Console.BackgroundColor = ConsoleColor.Gray;
+await Task.Delay(1000);
+Console.Write("Mah3: ");
+var mah3 = Convert.ToInt32(Console.ReadLine());
+if (mah3 <= 0)
     Console.WriteLine("Error");
+else if (mah3 <= 3)
+    Console.WriteLine("Fasl bahar");
+else if (mah3 <= 6)
+    Console.WriteLine("Fasl tabestan");
+else if (mah3 <= 9)
+    Console.WriteLine("Fasl payeez");
+else if (mah3 <= 12)
+    Console.WriteLine("Fasl zemestan");
+else
+    Console.WriteLine("Error");
+
+
