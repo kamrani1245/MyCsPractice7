@@ -48,10 +48,8 @@ if (mah1 >= 1)
             {
                 if (mah1 > 12)
                 {
-
                     if (!(mah1 < 12))
                         Console.WriteLine("Error");
-
                 }
                 if (!(mah1 > 12))
                     Console.WriteLine("Fasl zemestan");
@@ -67,6 +65,3 @@ if (mah1 >= 1)
 }
 if (!(mah1 >= 1))
     Console.WriteLine("Error");
-
-
-
