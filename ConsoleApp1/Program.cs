@@ -27,3 +27,46 @@ if (mah < 1 || mah > 12)
     Console.WriteLine("Error");
 }
 
+
+
+
+
+
+Console.Clear();
+Console.ForegroundColor = ConsoleColor.Green;
+Console.BackgroundColor = ConsoleColor.Gray;
+await Task.Delay(1000);
+Console.Write("Mah1: ");
+var mah1 = Convert.ToInt32(Console.ReadLine());
+if (mah1 >= 1)
+{
+    if (mah1 > 3)
+    {
+        if (mah1 > 6)
+        {
+            if (mah1 > 9)
+            {
+                if (mah1 > 12)
+                {
+
+                    if (!(mah1 < 12))
+                        Console.WriteLine("Error");
+
+                }
+                if (!(mah1 > 12))
+                    Console.WriteLine("Fasl zemestan");
+            }
+            if (!(mah1 > 9))
+                Console.WriteLine("Fasl payeez");
+        }
+        if (!(mah1 > 6))
+            Console.WriteLine("Fasl tabestan");
+    }
+    if (!(mah1 > 3))
+        Console.WriteLine("Fasl bahar");
+}
+if (!(mah1 >= 1))
+    Console.WriteLine("Error");
+
+
+
